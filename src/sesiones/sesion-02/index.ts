@@ -1,3 +1,4 @@
 export { Sesion02Screen } from './Sesion02Screen';
 export { ProductCard } from './components/ProductCard';
-export type { ProductCardData } from './domain/prouct-card';
+export { products } from './domain/product-list';
+export type { Product } from './domain/product';

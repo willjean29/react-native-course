@@ -1,4 +1,4 @@
-export type ProductCardData = {
+export type Product = {
   id: number;
   title: string;
   description: string;
