@@ -18,6 +18,12 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 import { Sesion02Screen } from './src/sesiones/sesion-02';
+import {
+  FlexBox,
+  Position,
+  PositionScreen,
+  Sesion03Screen,
+} from './src/sesiones/sesion-03';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -26,7 +32,10 @@ function App() {
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       {/* <AppContent /> */}
-      <Sesion02Screen />
+      {/* <Sesion03Screen /> */}
+      {/* <PositionScreen /> */}
+      {/* <FlexBox /> */}
+      <Position />
     </SafeAreaProvider>
   );
 }
