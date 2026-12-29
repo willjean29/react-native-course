@@ -12,7 +12,7 @@ export const FlexBox = (props: FlexBoxProps) => {
         <View
           style={[
             styles.item,
-            { backgroundColor: 'green', alignItems: 'flex-start' },
+            { backgroundColor: 'green', alignSelf: 'flex-end' },
           ]}
         />
         <View style={[styles.item, { backgroundColor: 'blue' }]} />
@@ -26,11 +26,13 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    backgroundColor: '#F3F4F6',
+    backgroundColor: 'yellow',
     flex: 1,
 
     borderWidth: 1,
     borderColor: '#D1D5DB',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
   },
   item: {
     height: 100,

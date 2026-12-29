@@ -7,7 +7,7 @@ interface PositionProps {}
 export const Position = (props: PositionProps) => {
   return (
     <SafeAreaView style={styles.screen}>
-      <View style={styles.productCard}>
+      <View style={[styles.productCard]}>
         <View style={[styles.badge]}>
           <Text style={styles.badgeText}>Nuevo</Text>
         </View>
@@ -16,6 +16,12 @@ export const Position = (props: PositionProps) => {
           El badge sobresale de la esquina con position: 'absolute'.
         </Text>
       </View>
+      <Pressable
+        style={styles.floatingButton}
+        onPress={() => console.log('Botón presionado')}
+      >
+        <Text style={styles.floatingButtonText}>+</Text>
+      </Pressable>
     </SafeAreaView>
   );
 };
@@ -37,6 +43,10 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     paddingHorizontal: 8,
     paddingVertical: 4,
+    position: 'absolute',
+    zIndex: 1,
+    right: 20,
+    top: -10,
   },
   badgeText: {
     color: '#FFFFFF',
@@ -50,5 +60,24 @@ const styles = StyleSheet.create({
   productDescription: {
     fontSize: 14,
     color: '#6B7280',
+  },
+  floatingButton: {
+    backgroundColor: '#3B82F6',
+    borderRadius: 24,
+    width: 48,
+    height: 48,
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    position: 'absolute',
+    bottom: 24,
+    right: 24,
+  },
+  floatingButtonText: {
+    color: '#FFFFFF',
+    fontSize: 24,
+    fontWeight: 'bold',
+    textAlign: 'center',
+    lineHeight: 24,
   },
 });
