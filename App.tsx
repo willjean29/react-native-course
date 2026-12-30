@@ -24,6 +24,13 @@ import {
   PositionScreen,
   Sesion03Screen,
 } from './src/sesiones/sesion-03';
+import {
+  EjemplosMenu,
+  ExampleShell,
+  PaperComponents,
+  Sesion04Screen,
+  TextSurfaceScreen,
+} from './src/sesiones/sesion-04';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -35,7 +42,11 @@ function App() {
       {/* <Sesion03Screen /> */}
       {/* <PositionScreen /> */}
       {/* <FlexBox /> */}
-      <Position />
+      {/* <Position /> */}
+      {/* <Sesion04Screen /> */}
+      {/* <EjemplosMenu /> */}
+      {/* <TextSurfaceScreen onBack={() => console.log('Volver al menú')} /> */}
+      <PaperComponents />
     </SafeAreaProvider>
   );
 }
