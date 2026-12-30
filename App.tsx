@@ -32,10 +32,10 @@ function App() {
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       {/* <AppContent /> */}
-      <Sesion03Screen />
+      {/* <Sesion03Screen /> */}
       {/* <PositionScreen /> */}
       {/* <FlexBox /> */}
-      {/* <Position /> */}
+      <Position />
     </SafeAreaProvider>
   );
 }
