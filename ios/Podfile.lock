@@ -1421,10 +1421,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-<<<<<<< HEAD
-=======
   - react-native-vector-icons-material-design-icons (14.0.3)
->>>>>>> sesion-04
   - React-NativeModulesApple (0.88.2):
     - hermes-engine
     - React-bridging
@@ -1873,10 +1870,7 @@ DEPENDENCIES:
   - React-microtasksnativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/microtasks`)
   - React-mutationobservernativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/mutationobserver`)
   - react-native-safe-area-context (from `../node_modules/react-native-safe-area-context`)
-<<<<<<< HEAD
-=======
   - "react-native-vector-icons-material-design-icons (from `../node_modules/@react-native-vector-icons/material-design-icons`)"
->>>>>>> sesion-04
   - React-NativeModulesApple (from `../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios`)
   - React-networking (from `../node_modules/react-native/ReactCommon/react/networking`)
   - React-oscompat (from `../node_modules/react-native/ReactCommon/oscompat`)
@@ -2015,6 +2009,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/react/nativemodule/mutationobserver"
   react-native-safe-area-context:
     :path: "../node_modules/react-native-safe-area-context"
+  react-native-vector-icons-material-design-icons:
+    :path: "../node_modules/@react-native-vector-icons/material-design-icons"
   React-NativeModulesApple:
     :path: "../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios"
   React-networking:
@@ -2143,6 +2139,7 @@ SPEC CHECKSUMS:
   React-microtasksnativemodule: efcb0bb8791065be32df308a85a84ffff6ac5d99
   React-mutationobservernativemodule: 20621ea54ce4c0995301e23a7c7fbef5087ec3f9
   react-native-safe-area-context: f0a72873520949c9284ae231bc5237ad5bf38c1a
+  react-native-vector-icons-material-design-icons: bf528a20d64ae6ef59e2a1f21b2ee571797cb286
   React-NativeModulesApple: 0fc4fa2428af6e363d39be3db0f18080e35904e7
   React-networking: 105c6b3e50d60d4af83f6554b32e51d83ad3cbe4
   React-oscompat: 119f5bf0fe5943eaaad85b8862b95c786a99a335
@@ -2183,6 +2180,6 @@ SPEC CHECKSUMS:
   SocketRocket: d57b1af80c029e12a75cd9b218287c67381e4593
   Yoga: 58b502c52b14ad3c4468805d461fc37d275c2a42
 
-PODFILE CHECKSUM: 773c580e956b0d58afe35af3102a0dc04cc4bc28
+PODFILE CHECKSUM: 2d38f8f6357a2595e5a510b6379cdcfb7aa8e1ba
 
 COCOAPODS: 1.15.2
